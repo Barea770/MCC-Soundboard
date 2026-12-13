@@ -1,0 +1,25 @@
+{
+  "name": "MCC Soundboard",
+  "short_name": "MCC Board",
+  "description": "Aviation MCC Soundboard – Offline-fähige Web-App mit eigenen Sound-Gruppen und Tastatur-Shortcuts.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080b11",
+  "theme_color": "#080b11",
+  "lang": "de",
+  "categories": [
+    "entertainment",
+    "music",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
